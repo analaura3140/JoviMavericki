@@ -27,3 +27,4 @@ export const buildChallengeData: BuildChallengeData = {
   birthYear: null, // ERRO 9: null não é number
   weight: undefined, // ERRO 10: undefined não é number
 }
+// oi
